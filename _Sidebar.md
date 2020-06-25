@@ -2,3 +2,4 @@
   - [Reports](https://github.com/MetanoKid/cpp-build-analyzer/wiki/Reports)
     - [File Inclusions](https://github.com/MetanoKid/cpp-build-analyzer/wiki/File-inclusions)
     - [File Compilations](https://github.com/MetanoKid/cpp-build-analyzer/wiki/File-compilations)
+    - [Function Compilations](https://github.com/MetanoKid/cpp-build-analyzer/wiki/Function-compilations)
