@@ -12,11 +12,11 @@ If we were to check the [sample file provided in the repo](https://github.com/Me
 Similar to other reports, we get the average time and related metrics.  
 Remember: functions are getting compiled in parallel, so adding individual occurrences together wouldn't yield a valid total.
 
-#### Rule of thumb
+### Rule of thumb
 
 > **Having a function that gets compiled many times and takes a high average should hint you for improvements.**
 
-##### What now?
+#### What now?
 
 Say you've found some function whose impact in the build you want to improve. Ask yourself some questions:
 

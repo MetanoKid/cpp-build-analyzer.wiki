@@ -11,7 +11,7 @@ You can open this file in Visual Studio with the `DGML Editor` (just drag-and-dr
 
 This report's viability is mostly aimed at small-sized projects (whose build you may not be even profiling).
 
-#### Rule of thumb
+### Rule of thumb
 
 > **Because it's cumbersome to inspect, just rely on this report to check for inclusions you didn't expect**
 
@@ -51,11 +51,11 @@ Now imagine `A.h` takes a high average time to be included. That would mean you'
 
 In this example, `FunctionCompilationsAnalyzer.h` is taking relatively long to be included because of another file.
 
-#### Rule of thumb
+### Rule of thumb
 
 > **Having a file with a lot of occurrences and a high average usually means that file is causing you issues.**
 
-##### What now?
+#### What now?
 
 Say you've found some file and want to fix the issue. Ask yourself these questions:
 

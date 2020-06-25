@@ -14,11 +14,11 @@ There's a little caveat to the `Compilation time` column: it measures the time i
 
 ![Total compilation time](./Reports/file-compilations/total-compilation-time.png "Sample showing the combined time from front-end and back-end phases")
 
-#### Rule of thumb
+### Rule of thumb
 
 > **Front-end times have a bigger impact on total compilation times than back-end times. Check for outliers!**
 
-##### What now?
+#### What now?
 
 Say you've found some file that takes a lot of seconds to get compiled.
 
