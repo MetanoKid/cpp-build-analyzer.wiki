@@ -7,7 +7,7 @@ To create it, we record all inclusions from all files as reported by the SDK.
 
 You can open this file in Visual Studio with the `DGML Editor` (just drag-and-drop the file into Visual), which you can install from Visual Studio Installer. I also recommend installing the `DGML Power Tools` extension, which has cool features like only showing the direct and indirect inclusions for a file:
 
-![Filtered inclusion hierarchy](./filtered-inclusion-hierarchy.png "Filtered inclusion hierarchy showing FileInclusions.h and its direct and indirect inclusions")
+![Filtered inclusion hierarchy](./Reports/file-inclusions/filtered-inclusion-hierarchy.png "Filtered inclusion hierarchy showing FileInclusions.h and its direct and indirect inclusions")
 
 This report's viability is mostly aimed at small-sized projects (whose build you may not be even profiling).
 
@@ -43,11 +43,11 @@ That's why we can't sum all occurrences together: that would only give us a vali
 
 There's something you should keep in mind when looking at this report. Imagine we have this inclusion hierarchy:
 
-![Sample inclusion hierarchy](./sample-inclusion-hierarchy.png "Sample showing an inclusion hierarchy")
+![Sample inclusion hierarchy](./Reports/file-inclusions/sample-inclusion-hierarchy.png "Sample showing an inclusion hierarchy")
 
 Now imagine `A.h` takes a high average time to be included. That would mean you'd get high averages in `B.h`, `C.h` and `D.h` as well!
 
-![Sample trace](./sample-trace.png "Sample showing a flame graph zoomed to an inclusion hierarchy")
+![Sample trace](./Reports/file-inclusions/sample-trace.png "Sample showing a flame graph zoomed to an inclusion hierarchy")
 
 In this example, `FunctionCompilationsAnalyzer.h` is taking relatively long to be included because of another file.
 
